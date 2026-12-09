@@ -191,10 +191,39 @@ neon-snake-3d/
 
 ---
 
-## Built with
+## Tech stack
 
-- [Three.js](https://threejs.org/) — 3D rendering
-- UnrealBloomPass — neon glow
-- [Vite](https://vite.dev/) — dev server and build
+### Core
+
+| Tech | Version | What it does |
+|---|---|---|
+| [Three.js](https://threejs.org/) | 0.180 | 3D engine — scene, camera, lighting, meshes, materials, grid, particles |
+| UnrealBloomPass | (Three.js addon) | Post-processing that creates the neon glow |
+| EffectComposer, RenderPass, OutputPass | (Three.js addons) | Render pipeline that runs the bloom and tone mapping |
+| [Vite](https://vite.dev/) | 7 | Dev server and production build tool |
+
+### Languages & browser APIs
+
+| Tech | What it does |
+|---|---|
+| JavaScript (ES modules) | All game logic — `src/main.js` |
+| CSS | Neon UI, CRT scanlines, vignette, responsive layout, mobile d-pad |
+| HTML | Page shell, HUD, start / game-over overlays |
+| WebAudio API | Beep sounds on eating and crashing (no audio files) |
+| localStorage | Saves your best score in the browser |
+| Pointer & Touch events | Swipe and on-screen d-pad controls |
+| [Google Fonts](https://fonts.google.com/) | Orbitron + Rajdhani for the arcade look |
+
+### Hosting & workflow
+
+| Tech | What it does |
+|---|---|
+| Git + GitHub | Version control and public repo |
+| Vercel | Hosting and auto-deploy from GitHub pushes |
+| Bun / npm | Package managers — both lockfiles included (`bun.lock`, `package-lock.json`) |
+
+No framework like React was needed — vanilla JavaScript is plenty for a game this size.
+
+---
 
 Made by Juliano Mangli — 0xM4NGL1 🤙🏾
