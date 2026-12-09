@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#05050f" />
+    <meta name="description" content="Neon Snake 3D — a glowing 3D snake game built with Three.js." />
+    <title>NEON SNAKE 3D</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="game-canvas"></canvas>
+    <div class="scanlines" aria-hidden="true"></div>
+    <div class="vignette" aria-hidden="true"></div>
+
+    <!-- HUD -->
+    <header class="hud">
+      <div class="hud-title">NEON<span>SNAKE</span></div>
+      <div class="hud-stats">
+        <div class="stat"><span class="stat-label">SCORE</span><span class="stat-value" id="score">0</span></div>
+        <div class="stat"><span class="stat-label">BEST</span><span class="stat-value" id="best">0</span></div>
+      </div>
+    </header>
+
+    <!-- Start / Game over overlay -->
+    <div class="overlay" id="overlay">
+      <div class="panel">
+        <div class="panel-kicker" id="panel-kicker">// SYSTEM READY</div>
+        <h1 class="panel-title" id="panel-title">NEON SNAKE</h1>
+        <p class="panel-sub" id="panel-sub">Eat the glow. Avoid the dark. Grow forever.</p>
+        <div class="panel-score" id="panel-score" hidden>
+          <span>FINAL SCORE</span><strong id="final-score">0</strong>
+        </div>
+        <button class="btn" id="start-btn"><span>START GAME</span></button>
+        <div class="controls-hint">
+          <span class="key">↑</span><span class="key">↓</span><span class="key">←</span><span class="key">→</span>
+          <span class="or">or</span>
+          <span class="key">W</span><span class="key">A</span><span class="key">S</span><span class="key">D</span>
+          <span class="or">or</span>
+          <span class="key">SWIPE</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile d-pad -->
+    <div class="dpad" id="dpad" aria-label="Direction controls">
+      <button class="dpad-btn up" data-dir="up" aria-label="Up">▲</button>
+      <button class="dpad-btn left" data-dir="left" aria-label="Left">◀</button>
+      <button class="dpad-btn right" data-dir="right" aria-label="Right">▶</button>
+      <button class="dpad-btn down" data-dir="down" aria-label="Down">▼</button>
+    </div>
+
+    <footer class="footer"><span id="status">STANDBY</span> <span class="dot">•</span> v1.0 <span class="dot">•</span> BUILT WITH THREE.JS</footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
