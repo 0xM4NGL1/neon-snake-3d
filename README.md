@@ -226,4 +226,4 @@ No framework like React was needed — vanilla JavaScript is plenty for a game t
 
 ---
 
-Made by Juliano Mangli — 0xM4NGL1 🤙🏾
+Made by Juliano Mangli — 0xM4NGL1🍃
